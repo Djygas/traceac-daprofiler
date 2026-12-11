@@ -1,0 +1,17 @@
+hub/__pycache__/*
+modules/__pycache__/*
+modules/visual/__pycache__/*
+modules/api_modules/__pycache__/*
+Reports/*
+hub_reports/*
+
+!user/exemple.txt
+!hub_reports/.notEmpty
+# runtime data and secrets
+*.log
+.env
+config.local.json
+Reports/
+hub_reports/
+__pycache__/
+*.pyc

@@ -1,0 +1,12 @@
+requests
+bs4
+selenium
+colorama
+googlesearch-python
+treelib
+leakcheck
+httpx
+tqdm
+linkedin-api~=2.0.0a
+numpy
+opencv-python
